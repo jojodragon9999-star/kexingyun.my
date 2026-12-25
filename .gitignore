@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build & VitePress cache outputs
+dist/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# Private internal audit reports & raw local source dumps
+reports/
+sources/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

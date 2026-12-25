@@ -1,0 +1,70 @@
+/* ==========================================================================
+   KeXinCloud (可信云) Original Design Tokens
+   Palette: Deep Sea Blue · Electric Blue · Soft Violet · Cyan Atmosphere
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --kx-navy: #0a1d42;
+  --kx-navy-800: #132c5c;
+  --kx-navy-700: #1e3f7a;
+  --kx-electric: #2563eb;
+  --kx-electric-hover: #1d4ed8;
+  --kx-electric-soft: #3b82f6;
+  --kx-cyan: #0ea5e9;
+  --kx-violet: #6366f1;
+  --kx-violet-soft: #8b5cf6;
+
+  /* Surfaces & Neutrals */
+  --kx-bg: #ffffff;
+  --kx-surface: #f4f7fc;
+  --kx-surface-2: #edf2fb;
+  --kx-surface-glass: rgba(255, 255, 255, 0.76);
+  --kx-surface-glass-strong: rgba(255, 255, 255, 0.9);
+  --kx-text: #1e293b;
+  --kx-text-secondary: #475569;
+  --kx-text-muted: #64748b;
+
+  /* Borders & Hairlines */
+  --kx-border: rgba(15, 38, 84, 0.09);
+  --kx-border-strong: rgba(37, 99, 235, 0.22);
+  --kx-border-glass: rgba(255, 255, 255, 0.78);
+
+  /* Soft Colored Elevation Shadows */
+  --kx-shadow-xs: 0 2px 8px rgba(10, 29, 66, 0.04);
+  --kx-shadow-sm: 0 8px 24px rgba(10, 29, 66, 0.06), 0 1px 3px rgba(10, 29, 66, 0.04);
+  --kx-shadow-md: 0 16px 40px rgba(15, 42, 96, 0.09), 0 2px 8px rgba(15, 42, 96, 0.04);
+  --kx-shadow-lg: 0 24px 64px rgba(15, 42, 96, 0.14), 0 4px 16px rgba(37, 99, 235, 0.08);
+  --kx-shadow-glow: 0 12px 32px rgba(37, 99, 235, 0.26);
+
+  /* Gradients */
+  --kx-grad-brand: linear-gradient(135deg, #0a1d42 0%, #2563eb 54%, #6366f1 100%);
+  --kx-grad-cta: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #0ea5e9 100%);
+  --kx-grad-atmosphere: radial-gradient(circle at 16% 18%, rgba(37, 99, 235, 0.14), transparent 44%),
+    radial-gradient(circle at 86% 20%, rgba(124, 58, 237, 0.14), transparent 46%),
+    radial-gradient(circle at 55% 84%, rgba(14, 165, 233, 0.11), transparent 48%);
+  --kx-grad-surface: linear-gradient(180deg, #f7faff 0%, #eef4fd 50%, #f8faff 100%);
+  --kx-grad-dark-card: linear-gradient(145deg, #0a1d42 0%, #163268 55%, #2b3a8c 100%);
+
+  /* Radii */
+  --kx-radius-sm: 12px;
+  --kx-radius-md: 18px;
+  --kx-radius-lg: 24px;
+  --kx-radius-xl: 32px;
+  --kx-radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --kx-container: 1200px;
+  --kx-nav-height: 74px;
+  --kx-section-py: clamp(64px, 8vw, 108px);
+
+  /* Typography */
+  --kx-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --kx-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Motion */
+  --kx-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --kx-dur-fast: 180ms;
+  --kx-dur-base: 300ms;
+  --kx-dur-slow: 600ms;
+}
